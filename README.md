@@ -8,7 +8,7 @@ Il existe beaucoup de plugins d'avis Google, mais la plupart ne gèrent qu'une s
 
 Les avis sont mis à jour chaque jour. Le client peut aussi en ajouter à la main, et si Google ne répond pas, ce sont ceux-là qui s'affichent. La section n'est donc jamais vide.
 
-J'ai retiré les données du client. Le code est dans `src/`, un fichier par rôle.
+Le code est dans `src/`, un fichier par rôle.
 
 ## Les fichiers
 
