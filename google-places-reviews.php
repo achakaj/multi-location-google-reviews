@@ -6,7 +6,7 @@
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Abdel Achakaj
- * License:           GPL-2.0-or-later
+ * License:           Tous droits réservés - lecture seule
  * Text Domain:       google-places-reviews
  *
  * @package GooglePlacesReviews
